@@ -16,6 +16,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        // Create 3 main test users
         User::updateOrCreate(
             ['email' => 'alice@example.com'],
             [
@@ -39,5 +40,10 @@ class DatabaseSeeder extends Seeder
                 'password' => Hash::make('password123'),
             ]
         );
+
+        // Create 100 fake users with password123
+        User::factory()->count(100)->create([
+            'password' => Hash::make('password123'),
+        ]);
     }
 }
