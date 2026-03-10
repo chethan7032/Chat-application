@@ -1,0 +1,311 @@
+/* Phase 3 Chat UI skin */
+:root {
+  --p3-bg-a: #f6efe5;
+  --p3-bg-b: #f3f8f7;
+  --p3-ink: #142028;
+  --p3-muted: #5f6f79;
+  --p3-panel: rgba(255, 255, 255, 0.74);
+  --p3-border: rgba(20, 32, 40, 0.12);
+  --p3-accent: #0d9488;
+  --p3-accent-2: #f97316;
+  --p3-soft-shadow: 0 14px 42px rgba(20, 32, 40, 0.14);
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  background: radial-gradient(circle at 12% 16%, #f7ddd2 0%, transparent 34%),
+    radial-gradient(circle at 88% 8%, #d7efe8 0%, transparent 30%),
+    linear-gradient(140deg, var(--p3-bg-a) 0%, var(--p3-bg-b) 100%);
+}
+
+.messenger-phase3 {
+  border: 1px solid var(--p3-border);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--p3-soft-shadow);
+}
+
+.messenger-phase3 .m-header,
+.messenger-phase3 .messenger-infoView nav {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(245, 251, 251, 0.9));
+  border-color: var(--p3-border);
+}
+
+.messenger-phase3 .m-header a,
+.messenger-phase3 .user-name,
+.messenger-phase3 .info-name,
+.messenger-phase3 .messenger-title span {
+  color: var(--p3-ink);
+}
+
+.messenger-phase3 .messenger-headTitle,
+.messenger-phase3 .user-name,
+.messenger-phase3 .info-name {
+  font-family: "Fraunces", serif;
+  letter-spacing: 0.2px;
+}
+
+.messenger-phase3 .messenger-search {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--p3-border);
+  border-radius: 999px;
+  color: var(--p3-ink);
+  padding: 12px 18px;
+}
+
+.messenger-phase3 .messenger-search:focus {
+  border-color: rgba(13, 148, 136, 0.46);
+  box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.12);
+}
+
+.messenger-phase3 .messenger-title span {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+  color: var(--p3-muted);
+}
+
+.messenger-phase3 .messenger-list-item {
+  margin: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  animation: p3-enter 0.4s ease both;
+}
+
+.messenger-phase3 .messenger-list-item:hover {
+  transform: translateY(-1px);
+  border-color: rgba(13, 148, 136, 0.26);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.messenger-phase3 .m-list-active {
+  border-color: rgba(13, 148, 136, 0.4);
+  background: linear-gradient(130deg, rgba(13, 148, 136, 0.12), rgba(249, 115, 22, 0.1));
+}
+
+.messenger-phase3 .messenger-list-item td p,
+.messenger-phase3 .messenger-list-item td p span,
+.messenger-phase3 .messenger-list-item td > span {
+  color: var(--p3-ink);
+}
+
+.messenger-phase3 .messenger-list-item td > span {
+  opacity: 0.86;
+}
+
+.messenger-phase3 .message-hint span {
+  color: var(--p3-muted);
+}
+
+.messenger-phase3 .messages-container {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), rgba(247, 252, 250, 0.72));
+}
+
+.messenger-phase3 .message-card {
+  animation: p3-enter 0.35s ease both;
+}
+
+.messenger-phase3 .mc-sender .message {
+  background: linear-gradient(140deg, var(--p3-accent), #14b8a6);
+  color: #fff;
+  border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 18px rgba(13, 148, 136, 0.25);
+}
+
+.messenger-phase3 .mc-receiver .message {
+  background: #ffffff;
+  border: 1px solid rgba(20, 32, 40, 0.08);
+  color: var(--p3-ink);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.messenger-phase3 .message-card .message-time {
+  color: var(--p3-muted);
+}
+
+.messenger-phase3 .messenger-sendCard {
+  background: rgba(255, 255, 255, 0.88);
+  border-top: 1px solid var(--p3-border);
+  backdrop-filter: blur(7px);
+}
+
+.messenger-phase3 #message-form {
+  border-radius: 16px;
+  border: 1px solid var(--p3-border);
+  background: rgba(255, 255, 255, 0.94);
+  padding: 6px;
+}
+
+.messenger-phase3 #message-form .m-send {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.messenger-phase3 #message-form .send-button {
+  border-radius: 12px;
+  background: linear-gradient(145deg, var(--p3-accent-2), #fb923c);
+}
+
+.messenger-phase3 .messenger-infoView {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(241, 249, 246, 0.86));
+  border-left: 1px solid var(--p3-border);
+}
+
+.messenger-phase3 .delete-conversation {
+  border-radius: 10px;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  background: rgba(239, 68, 68, 0.08);
+}
+
+.messenger-phase3 .activeStatus {
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 0 0 5px rgba(13, 148, 136, 0.14);
+}
+
+/* Phase 3.1: Avatar ring gradients */
+.messenger-phase3 .avatar {
+  position: relative;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.22),
+              0 0 0 1px rgba(255, 255, 255, 0.8);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.messenger-phase3 .avatar:hover {
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.3),
+              0 0 0 1px rgba(255, 255, 255, 0.95);
+  transform: scale(1.04);
+}
+
+.messenger-phase3 .m-list-active .avatar {
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.42),
+              0 0 12px rgba(13, 148, 136, 0.18),
+              0 0 0 1px rgba(255, 255, 255, 0.95);
+}
+
+/* Phase 3.1: Unread badge redesign */
+.messenger-phase3 .messenger-list-item .activeStatus {
+  background: linear-gradient(135deg, var(--p3-accent-2), #fb923c);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.4),
+              0 0 0 3px rgba(249, 115, 22, 0.12);
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+.messenger-phase3 .messenger-list-item td .unread-count {
+  background: linear-gradient(135deg, var(--p3-accent-2), #fb923c);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(249, 115, 22, 0.35);
+  animation: p3-pulse 2s ease infinite;
+}
+
+/* Phase 3.1: Empty states */
+.messenger-phase3 .p3-empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  animation: p3-enter 0.6s ease both;
+}
+
+.messenger-phase3 .p3-empty-state .p3-empty-icon {
+  font-size: 3.5rem;
+  color: rgba(13, 148, 136, 0.25);
+  margin-bottom: 18px;
+  display: block;
+}
+
+.messenger-phase3 .p3-empty-state .p3-empty-title {
+  font-family: "Fraunces", serif;
+  font-size: 1.2rem;
+  color: var(--p3-ink);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.messenger-phase3 .p3-empty-state .p3-empty-text {
+  color: var(--p3-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Phase 3.1: Stagger animation enhancements */
+.messenger-phase3 .messenger-list-item {
+  margin: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  animation: p3-stagger-in 0.45s ease both;
+  animation-delay: calc(var(--stagger-delay, 0) * 0.05s);
+}
+
+.messenger-phase3 .message-card {
+  animation: p3-message-in 0.4s ease both;
+}
+
+@keyframes p3-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes p3-stagger-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes p3-message-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes p3-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 980px) {
+  .messenger-phase3 {
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    box-shadow: none;
+  }
+
+  .messenger-phase3 .m-header {
+    padding-top: 10px;
+  }
+
+  .messenger-phase3 .messenger-list-item {
+    margin: 4px 6px;
+  }
+}
