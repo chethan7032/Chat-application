@@ -1,59 +1,249 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# 💬 ChatApp — Real-Time Messenger
 
-## About Laravel
+**A modern, full-featured real-time chat application built with Laravel 12 & WebSockets**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+[![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+</div>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## ✨ Features
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+| Feature | Description |
+|---|---|
+| ⚡ **Real-Time Messaging** | Instant message delivery powered by Laravel Reverb (WebSockets) |
+| ⌨️ **Typing Indicators** | Live animated dots when the other person is typing |
+| 👁️ **Read Receipts** | Double-check marks when messages are seen |
+| 🟢 **Online Status** | See who's online or offline in real time |
+| ⭐ **Favorites** | Pin your most important conversations for quick access |
+| 💾 **Saved Messages** | Save messages privately to yourself |
+| 📎 **File & Image Sharing** | Send images (PNG, JPG, GIF) and files (ZIP, RAR, TXT) |
+| 🎨 **Custom Messenger Colors** | Personalize your chat color theme |
+| 🌙 **Dark Mode** | Full dark mode support |
+| 🔒 **Authentication** | Secure login & registration via Laravel Breeze |
+| 🔍 **User Search** | Search contacts by name or message history |
+| 🗑️ **Delete Messages** | Delete individual messages or full conversations |
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🛠️ Tech Stack
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Backend
+- **[Laravel 12](https://laravel.com)** — PHP framework
+- **[Laravel Reverb](https://reverb.laravel.com)** — First-party WebSocket server
+- **[Chatify](https://github.com/munafio/chatify)** — Chat messenger package
+- **[Laravel Sanctum](https://laravel.com/docs/sanctum)** — API authentication
+- **[Laravel Breeze](https://laravel.com/docs/starter-kits)** — Authentication scaffolding
+- **[Pusher PHP Server](https://github.com/pusher/pusher-http-php)** — Broadcasting driver
 
-### Premium Partners
+### Frontend
+- **[Tailwind CSS](https://tailwindcss.com)** — Utility-first CSS framework
+- **[Alpine.js](https://alpinejs.dev)** — Lightweight JS framework
+- **[Vite](https://vitejs.dev)** — Frontend build tool
+- **jQuery + Pusher JS** — Real-time event handling
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### Database
+- **SQLite** (default) — Zero-config local database
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🚀 Getting Started
 
-## Code of Conduct
+### Prerequisites
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- PHP >= 8.2
+- Composer
+- Node.js >= 16
+- Git
 
-## Security Vulnerabilities
+### Installation
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**1. Clone the repository**
+```bash
+git clone https://github.com/chethan7032/Chat-application.git
+cd Chat-application
+```
 
-## License
+**2. Install PHP dependencies**
+```bash
+composer install
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**3. Install Node dependencies**
+```bash
+npm install
+```
+
+**4. Set up environment file**
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+**5. Configure your `.env` file**
+```env
+DB_CONNECTION=sqlite
+
+BROADCAST_CONNECTION=reverb
+
+REVERB_APP_ID=your_app_id
+REVERB_APP_KEY=your_app_key
+REVERB_APP_SECRET=your_app_secret
+REVERB_HOST=localhost
+REVERB_PORT=8080
+REVERB_SCHEME=http
+
+PUSHER_APP_ID=your_app_id
+PUSHER_APP_KEY=your_app_key
+PUSHER_APP_SECRET=your_app_secret
+PUSHER_APP_CLUSTER=mt1
+PUSHER_HOST=127.0.0.1
+PUSHER_PORT=8080
+PUSHER_SCHEME=http
+```
+
+**6. Create the SQLite database**
+```bash
+touch database/database.sqlite
+```
+
+**7. Run migrations and seed the database**
+```bash
+php artisan migrate:fresh --seed
+```
+
+**8. Build frontend assets**
+```bash
+npm run build
+```
+
+---
+
+## ▶️ Running the Application
+
+You need **3 terminals** running simultaneously:
+
+**Terminal 1 — Laravel server**
+```bash
+php artisan serve
+```
+
+**Terminal 2 — Reverb WebSocket server**
+```bash
+php artisan reverb:start --debug
+```
+
+**Terminal 3 — Vite (for development)**
+```bash
+npm run dev
+```
+
+Then open your browser at: **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+
+---
+
+## 👥 Demo Users
+
+After seeding, 103 users are available. Use any of these to log in:
+
+| Name | Email | Password |
+|---|---|---|
+| Alice Johnson | alice@example.com | password123 |
+| Bob Smith | bob@example.com | password123 |
+| Charlie Brown | charlie@example.com | password123 |
+| *(100 more fake users)* | see database | password123 |
+
+---
+
+## 📁 Project Structure
+
+```
+Chat-application/
+├── app/
+│   ├── Http/Controllers/     # Request handlers
+│   ├── Models/               # Eloquent models (User, ChMessage, ChFavorite...)
+│   └── Services/             # ChatPolicyService
+├── config/
+│   └── chatify.php           # Messenger configuration
+├── database/
+│   ├── migrations/           # Database schema
+│   └── seeders/              # DatabaseSeeder (103 users)
+├── public/
+│   └── js/chatify/           # Chat frontend logic
+├── resources/
+│   ├── js/                   # Alpine.js + Axios bootstrap
+│   ├── css/                  # Tailwind styles
+│   └── views/vendor/Chatify/ # Messenger blade templates
+└── routes/
+    ├── web.php
+    ├── channels.php          # Broadcasting channel auth
+    └── chatify/              # Chatify package routes
+```
+
+---
+
+## ⚙️ Configuration
+
+### Chatify Settings (`config/chatify.php`)
+| Option | Default | Description |
+|---|---|---|
+| `storage_disk_name` | `public` | Disk for uploaded files |
+| `user_avatar.default` | `avatar.png` | Default user avatar |
+| `attachments.max_upload_size` | `150 MB` | Max file upload size |
+| `gravatar.enabled` | `true` | Use Gravatar for avatars |
+
+---
+
+## 🔧 Common Issues
+
+**`ViteManifestNotFoundException`**
+```bash
+npm run build
+```
+
+**`Pusher key null` error**
+> Make sure `PUSHER_APP_KEY` values are set in your `.env` file.
+
+**`No internet access` in messenger**
+> Ensure your Reverb WebSocket server is running: `php artisan reverb:start`
+
+**SQLite database missing**
+```bash
+touch database/database.sqlite
+php artisan migrate
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+**Built with ❤️ using Laravel**
+
+⭐ **Star this repo if you found it helpful!** ⭐
+
+[![GitHub](https://img.shields.io/badge/GitHub-chethan7032-181717?style=for-the-badge&logo=github)](https://github.com/chethan7032/Chat-application)
+
+</div>
